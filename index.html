@@ -1,0 +1,216 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0"><title>温如鹏 | Creative Resume</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;700;900&amp;family=Noto+Sans+SC:wght@300;400;500;700&amp;display=swap" rel="stylesheet">
+<style>﻿*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}:root{--gold:#D4AF37;--gold-light:#F5E6A3;--gold-dark:#AA8C2C;--black:#0A0A0A;--dark:#111;--darker:#0D0D0D;--text:#E8E0D0;--text-dim:#8A8070}html{scroll-behavior:smooth;overflow-x:hidden}body{background:var(--black);color:var(--text);font-family:"Noto Sans SC",sans-serif;overflow-x:hidden}::-webkit-scrollbar{width:6px}::-webkit-scrollbar-track{background:var(--darker)}::-webkit-scrollbar-thumb{background:linear-gradient(180deg,var(--gold),var(--gold-dark));border-radius:3px}#loader{position:fixed;inset:0;z-index:9999;background:var(--black);display:flex;align-items:center;justify-content:center;flex-direction:column;transition:opacity .5s,visibility .5s}#loader.hidden{opacity:0;visibility:hidden;pointer-events:none}.loader-ring{width:60px;height:60px;border-radius:50%;border:3px solid transparent;border-top:3px solid var(--gold);animation:spin 1s linear infinite;position:relative}.loader-ring::before{content:"";position:absolute;top:6px;left:6px;right:6px;bottom:6px;border-radius:50%;border:3px solid transparent;border-top:3px solid var(--gold-light);animation:spin .6s linear infinite reverse}.loader-text{margin-top:20px;font-family:"Noto Serif SC",serif;color:var(--gold);font-size:12px;letter-spacing:6px;animation:pulse 1.5s infinite}@keyframes spin{to{transform:rotate(360deg)}}@keyframes pulse{0%,100%{opacity:.4}50%{opacity:1}}#particles-canvas{position:fixed;inset:0;z-index:0;pointer-events:none}nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:16px 40px;display:flex;justify-content:space-between;align-items:center;background:linear-gradient(180deg,rgba(10,10,10,.9) 0%,transparent 100%);backdrop-filter:blur(10px);transition:transform .3s}nav.hidden-nav{transform:translateY(-100%)}.nav-logo{font-family:"Noto Serif SC",serif;font-size:18px;font-weight:900;background:linear-gradient(135deg,var(--gold-light),var(--gold),var(--gold-dark));-webkit-background-clip:text;-webkit-text-fill-color:transparent;letter-spacing:4px}.nav-links{display:flex;gap:24px;list-style:none}.nav-links a{color:var(--text-dim);text-decoration:none;font-size:12px;letter-spacing:2px;position:relative;transition:color .3s}.nav-links a::after{content:"";position:absolute;bottom:-3px;left:0;width:0;height:1px;background:var(--gold);transition:width .3s}.nav-links a:hover{color:var(--gold)}.nav-links a:hover::after{width:100%}#hero{position:relative;height:100vh;display:flex;align-items:center;justify-content:center;flex-direction:column;text-align:center;z-index:1;overflow:hidden}.hero-bg{position:absolute;inset:0;background:radial-gradient(ellipse at 30% 20%,rgba(212,175,55,.04) 0%,transparent 50%),radial-gradient(ellipse at 70% 80%,rgba(212,175,55,.03) 0%,transparent 50%)}.hero-subtitle{font-size:12px;letter-spacing:10px;color:var(--gold);text-transform:uppercase;margin-bottom:16px;opacity:0;animation:fu .8s forwards .3s}.hero-title{font-family:"Noto Serif SC",serif;font-size:clamp(36px,6vw,80px);font-weight:900;background:linear-gradient(135deg,var(--gold-light),var(--gold),var(--gold-dark));-webkit-background-clip:text;-webkit-text-fill-color:transparent;opacity:0;animation:fu .8s forwards .5s}.hero-desc{font-size:14px;color:var(--text-dim);margin-top:16px;letter-spacing:2px;opacity:0;animation:fu .8s forwards .7s;max-width:500px;line-height:1.8}@keyframes fu{to{opacity:1;transform:translateY(0)}}.hero-scroll{position:absolute;bottom:30px;opacity:0;animation:fu .8s forwards 1s}.hero-scroll span{font-size:10px;letter-spacing:4px;color:var(--text-dim)}.scroll-line{width:1px;height:40px;background:linear-gradient(180deg,var(--gold),transparent);animation:sp 2s infinite;margin:8px auto 0}@keyframes sp{0%,100%{opacity:.3;transform:scaleY(.5)}50%{opacity:1;transform:scaleY(1)}}.hero-info{display:flex;gap:30px;margin-top:30px;justify-content:center;flex-wrap:wrap;opacity:0;animation:fu .8s forwards .9s}.hero-info-item{display:flex;align-items:center;gap:6px;font-size:12px;color:var(--text-dim)}.hero-info-item svg{width:14px;height:14px;fill:var(--gold)}section{position:relative;z-index:1;padding:60px 40px}.section-header{text-align:center;margin-bottom:50px}.section-tag{font-size:11px;letter-spacing:6px;color:var(--gold);text-transform:uppercase;margin-bottom:12px;display:inline-block;padding:4px 16px;border:1px solid rgba(212,175,55,.2);border-radius:15px}.section-title{font-family:"Noto Serif SC",serif;font-size:clamp(24px,3.5vw,36px);font-weight:900;background:linear-gradient(135deg,var(--gold-light),var(--gold));-webkit-background-clip:text;-webkit-text-fill-color:transparent}.section-line{width:40px;height:2px;margin:16px auto 0;background:linear-gradient(90deg,transparent,var(--gold),transparent)}#about{background:linear-gradient(180deg,var(--black) 0%,var(--darker) 100%)}.about-grid{max-width:1000px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}.about-avatar{position:relative;width:200px;height:200px;margin:0 auto}.avatar-frame{width:100%;height:100%;border-radius:50%;border:2px solid var(--gold);position:relative;overflow:hidden;background:linear-gradient(135deg,#1a1a1a,#0d0d0d);display:flex;align-items:center;justify-content:center}.avatar-frame::before{content:"";position:absolute;inset:-2px;border-radius:50%;background:conic-gradient(from 0deg,var(--gold),transparent,var(--gold),transparent,var(--gold));animation:spin 6s linear infinite;z-index:-1}.avatar-initials{font-family:"Noto Serif SC",serif;font-size:56px;font-weight:900;background:linear-gradient(135deg,var(--gold-light),var(--gold-dark));-webkit-background-clip:text;-webkit-text-fill-color:transparent}.about-text h3{font-family:"Noto Serif SC",serif;font-size:20px;color:var(--gold-light);margin-bottom:16px}.about-text p{font-size:13px;line-height:2;color:var(--text-dim);margin-bottom:12px}.about-tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}.about-tag{padding:4px 12px;border:1px solid rgba(212,175,55,.3);border-radius:15px;font-size:11px;color:var(--gold);transition:all .3s}.about-tag:hover{background:var(--gold);color:var(--black)}.contact-cards{max-width:1000px;margin:30px auto 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:16px}.contact-card{background:linear-gradient(135deg,rgba(212,175,55,.05),rgba(212,175,55,.02));border:1px solid rgba(212,175,55,.15);border-radius:10px;padding:16px;text-align:center;transition:all .3s}.contact-card:hover{border-color:var(--gold);transform:translateY(-3px);box-shadow:0 8px 30px rgba(212,175,55,.1)}.contact-card .label{font-size:10px;color:var(--text-dim);letter-spacing:2px;margin-bottom:6px}.contact-card .value{font-size:13px;color:var(--gold-light)}#skills{background:var(--darker)}.skills-container{max-width:900px;margin:0 auto}.skill-row{display:flex;align-items:center;margin-bottom:24px;opacity:0;transform:translateX(-20px);transition:all .5s}.skill-row.visible{opacity:1;transform:translateX(0)}.skill-label{width:100px;font-size:13px;color:var(--text-dim);letter-spacing:2px;text-align:right;padding-right:20px;flex-shrink:0}.skill-bar-bg{flex:1;height:3px;background:rgba(212,175,55,.1);border-radius:2px;overflow:hidden}.skill-bar{height:100%;border-radius:2px;background:linear-gradient(90deg,var(--gold-dark),var(--gold),var(--gold-light));width:0;transition:width 1.2s cubic-bezier(.25,.46,.45,.94)}.skill-percent{width:40px;font-size:12px;color:var(--gold);text-align:right;padding-left:12px}#experience{background:linear-gradient(180deg,var(--darker),var(--black))}.timeline{max-width:700px;margin:0 auto;position:relative}.timeline::before{content:"";position:absolute;left:50%;top:0;bottom:0;width:1px;background:linear-gradient(180deg,transparent,var(--gold),transparent);transform:translateX(-50%)}.timeline-item{display:flex;margin-bottom:40px;position:relative;opacity:0;transform:translateY(20px);transition:all .6s}.timeline-item.visible{opacity:1;transform:translateY(0)}.timeline-item:nth-child(odd){flex-direction:row-reverse;text-align:right}.timeline-item:nth-child(odd) .timeline-content{margin-right:40px;margin-left:0}.timeline-dot{position:absolute;left:50%;top:16px;width:10px;height:10px;background:var(--gold);border-radius:50%;transform:translateX(-50%);box-shadow:0 0 15px rgba(212,175,55,.4);z-index:2}.timeline-content{width:calc(50% - 40px);background:linear-gradient(135deg,rgba(212,175,55,.05),rgba(212,175,55,.02));border:1px solid rgba(212,175,55,.15);border-radius:10px;padding:20px;transition:all .3s}.timeline-content:hover{border-color:var(--gold);box-shadow:0 6px 25px rgba(212,175,55,.1);transform:translateY(-3px)}.timeline-year{font-size:11px;color:var(--gold);letter-spacing:2px;margin-bottom:6px}.timeline-role{font-family:"Noto Serif SC",serif;font-size:16px;color:var(--gold-light);margin-bottom:6px}.timeline-desc{font-size:12px;color:var(--text-dim);line-height:1.8}#portfolio{background:var(--black);padding-top:20px}.portfolio-tabs{display:flex;justify-content:center;gap:16px;margin-bottom:30px;flex-wrap:wrap}.tab-btn{padding:8px 24px;border:1px solid rgba(212,175,55,.3);border-radius:20px;background:transparent;color:var(--text-dim);font-size:12px;letter-spacing:1px;cursor:pointer;transition:all .3s;font-family:"Noto Sans SC",sans-serif}.tab-btn.active,.tab-btn:hover{background:var(--gold);color:var(--black);border-color:var(--gold);box-shadow:0 0 20px rgba(212,175,55,.2)}.portfolio-grid{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:24px}.portfolio-card{position:relative;border-radius:12px;overflow:hidden;border:1px solid rgba(212,175,55,.1);background:linear-gradient(135deg,#111,#0a0a0a);transition:all .4s;cursor:pointer;opacity:0;transform:scale(.9)}.portfolio-card.visible{opacity:1;transform:scale(1)}.portfolio-card:hover{transform:translateY(-6px);border-color:var(--gold);box-shadow:0 15px 40px rgba(212,175,55,.12)}.card-thumb{width:100%;aspect-ratio:16/9;position:relative;overflow:hidden}.card-thumb-bg{width:100%;height:100%;display:flex;align-items:center;justify-content:center;transition:transform .4s}.portfolio-card:hover .card-thumb-bg{transform:scale(1.1)}.card-play{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:40px;height:40px;border-radius:50%;border:2px solid rgba(212,175,55,.5);background:rgba(0,0,0,.5);display:flex;align-items:center;justify-content:center;opacity:0;transition:all .3s}.card-play::after{content:"";display:block;width:0;height:0;border-style:solid;border-width:6px 0 6px 10px;border-color:transparent transparent transparent var(--gold);margin-left:2px}.portfolio-card:hover .card-play{opacity:1}.card-info{padding:16px}.card-title{font-family:"Noto Serif SC",serif;font-size:14px;color:var(--gold-light);margin-bottom:4px}.card-category{font-size:10px;color:var(--text-dim);letter-spacing:2px;text-transform:uppercase}footer{position:relative;z-index:1;text-align:center;padding:40px 20px;border-top:1px solid rgba(212,175,55,.1);background:var(--darker)}.footer-name{font-family:"Noto Serif SC",serif;font-size:28px;font-weight:900;background:linear-gradient(135deg,var(--gold-light),var(--gold-dark));-webkit-background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:12px}.footer-tagline{font-size:12px;color:var(--text-dim);letter-spacing:4px;margin-bottom:20px}.footer-links{display:flex;justify-content:center;gap:24px;flex-wrap:wrap}.footer-link{color:var(--text-dim);text-decoration:none;font-size:12px;transition:color .3s}.footer-link:hover{color:var(--gold)}.footer-copy{margin-top:30px;font-size:10px;color:rgba(138,128,112,.3);letter-spacing:2px}.reveal{opacity:0;transform:translateY(30px);transition:all .6s cubic-bezier(.25,.46,.45,.94)}.reveal.visible{opacity:1;transform:translateY(0)}.reveal-delay-1{transition-delay:.1s}.reveal-delay-2{transition-delay:.2s}.reveal-delay-3{transition-delay:.3s}.deco-corner{position:fixed;width:80px;height:80px;pointer-events:none;z-index:0;opacity:.04}.deco-corner.tl{top:16px;left:16px;border-top:1px solid var(--gold);border-left:1px solid var(--gold)}.deco-corner.br{bottom:16px;right:16px;border-bottom:1px solid var(--gold);border-right:1px solid var(--gold)}.side-number{position:fixed;right:20px;top:50%;transform:translateY(-50%);z-index:50;display:flex;flex-direction:column;gap:16px}.side-number a{width:6px;height:6px;border-radius:50%;border:1px solid var(--gold);display:block;transition:all .3s}.side-number a.active{background:var(--gold);box-shadow:0 0 8px rgba(212,175,55,.4)}@media(max-width:768px){nav{padding:12px 20px}.nav-links{gap:12px}section{padding:50px 20px}.about-grid{grid-template-columns:1fr;text-align:center}.timeline::before{left:16px}.timeline-item,.timeline-item:nth-child(odd){flex-direction:column;text-align:left}.timeline-item:nth-child(odd) .timeline-content{margin:0 0 0 40px}.timeline-dot{left:16px}.timeline-content{width:calc(100% - 40px)}.portfolio-grid{grid-template-columns:1fr}.hero-info{flex-direction:column;align-items:center;gap:12px}.side-number{display:none}}
+
+#video-modal{position:fixed;inset:0;z-index:10000;background:rgba(0,0,0,.97);display:flex;align-items:center;justify-content:center;opacity:0;visibility:hidden;transition:all .4s ease;backdrop-filter:blur(30px)}
+#video-modal.active{opacity:1;visibility:visible}
+.modal-close{position:absolute;top:20px;right:20px;width:36px;height:36px;border:1px solid rgba(212,175,55,.4);border-radius:50%;background:transparent;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:all .3s ease;z-index:2}
+.modal-close:hover{background:var(--gold);border-color:var(--gold)}
+.modal-close::before,.modal-close::after{content:"";position:absolute;width:14px;height:1.5px;background:var(--gold)}
+.modal-close:hover::before,.modal-close:hover::after{background:var(--black)}
+.modal-close::before{transform:rotate(45deg)}
+.modal-close::after{transform:rotate(-45deg)}
+.modal-video-wrap{max-width:90vw;max-height:80vh;width:900px;border:1px solid rgba(212,175,55,.2);border-radius:12px;overflow:hidden;box-shadow:0 0 60px rgba(212,175,55,.15)}
+.modal-video-wrap video{width:100%;display:block;background:#000}
+.modal-title{text-align:center;margin-top:16px;font-family:"Noto Serif SC",serif;font-size:18px;color:var(--gold-light);letter-spacing:2px}
+</style></head><body>
+<div id="loader"><div class="loader-ring"></div><div class="loader-text">LOADING</div></div>
+<canvas id="particles-canvas"></canvas>
+<div class="deco-corner tl"></div><div class="deco-corner br"></div>
+<nav id="navbar"><div class="nav-logo">WRP</div><ul class="nav-links"><li><a href="#about">关于</a></li><li><a href="#skills">技能</a></li><li><a href="#experience">经历</a></li><li><a href="#portfolio">作品</a></li><li><a href="#contact">联系</a></li></ul></nav>
+<div class="side-number" id="sideNav"><a href="#hero" data-section="hero" class="active"></a><a href="#about" data-section="about"></a><a href="#skills" data-section="skills"></a><a href="#experience" data-section="experience"></a><a href="#portfolio" data-section="portfolio"></a><a href="#contact" data-section="contact"></a></div>
+<section id="hero"><div class="hero-bg"></div><p class="hero-subtitle">Creative Director &amp; Filmmaker</p><h1 class="hero-title">温如鹏</h1><p class="hero-desc">戏剧影视导演 &middot; 编剧 &middot; 拍摄 &middot; 剪辑<br>以镜头为笔，以光影为墨，讲述每一个动人的故事</p><div class="hero-info"><div class="hero-info-item"><svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg><span>中国&#183;深圳</span></div><div class="hero-info-item"><svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg><span>1697621354@qq.com</span></div><div class="hero-info-item"><svg viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg><span>19225238257</span></div></div></section>
+<section id="about"><div class="section-header reveal"><span class="section-tag">About Me</span><h2 class="section-title">关于我</h2><div class="section-line"></div></div><div class="about-grid"><div class="about-avatar reveal"><div class="avatar-frame"><span class="avatar-initials">温</span></div></div><div class="about-text reveal reveal-delay-2"><h3>用影像创造无限可能</h3><p>02年出生的创意导演，本科毕业于戏剧影视导演专业。从陕西省电视台到杨凌农高会记录陕西省长的重要时刻，从短剧《迷情》在红果平台爆款出圈，到担任演员宫海滨的专属摄影师——每一段经历都在锤炼我对视觉叙事的独特理解。</p><p>擅长导演、编剧、拍摄、剪辑全流程创作，精通大型活动现场快剪与TVC广告拍摄，同时积极探索AI影像创作的前沿边界。</p><div class="about-tags"><span class="about-tag">导演</span><span class="about-tag">编剧</span><span class="about-tag">拍摄</span><span class="about-tag">剪辑</span><span class="about-tag">美术</span><span class="about-tag">TVC</span><span class="about-tag">AI创作</span><span class="about-tag">快剪</span></div></div></div><div class="contact-cards reveal" id="contact"><div class="contact-card"><div class="label">电 话</div><div class="value">19225238257</div></div><div class="contact-card"><div class="label">邮 箱</div><div class="value">1697621354@qq.com</div></div><div class="contact-card"><div class="label">所在城市</div><div class="value">深 圳</div></div><div class="contact-card"><div class="label">学 历</div><div class="value">本科 &#183; 戏剧影视导演</div></div></div></section>
+<section id="skills"><div class="section-header reveal"><span class="section-tag">Skills</span><h2 class="section-title">专业技能</h2><div class="section-line"></div></div><div class="skills-container">
+<div class="skill-row" data-width="95"><div class="skill-label">导演执导</div><div class="skill-bar-bg"><div class="skill-bar"></div></div><div class="skill-percent">95%</div></div>
+<div class="skill-row" data-width="90"><div class="skill-label">剧本创作</div><div class="skill-bar-bg"><div class="skill-bar"></div></div><div class="skill-percent">90%</div></div>
+<div class="skill-row" data-width="92"><div class="skill-label">摄影摄像</div><div class="skill-bar-bg"><div class="skill-bar"></div></div><div class="skill-percent">92%</div></div>
+<div class="skill-row" data-width="93"><div class="skill-label">后期剪辑</div><div class="skill-bar-bg"><div class="skill-bar"></div></div><div class="skill-percent">93%</div></div>
+<div class="skill-row" data-width="88"><div class="skill-label">美术设计</div><div class="skill-bar-bg"><div class="skill-bar"></div></div><div class="skill-percent">88%</div></div>
+<div class="skill-row" data-width="85"><div class="skill-label">TVC拍摄</div><div class="skill-bar-bg"><div class="skill-bar"></div></div><div class="skill-percent">85%</div></div>
+<div class="skill-row" data-width="87"><div class="skill-label">活动快剪</div><div class="skill-bar-bg"><div class="skill-bar"></div></div><div class="skill-percent">87%</div></div>
+<div class="skill-row" data-width="80"><div class="skill-label">AI影像创作</div><div class="skill-bar-bg"><div class="skill-bar"></div></div><div class="skill-percent">80%</div></div>
+</div></section>
+<section id="experience"><div class="section-header reveal"><span class="section-tag">Experience</span><h2 class="section-title">工作经历</h2><div class="section-line"></div></div><div class="timeline">
+<div class="timeline-item"><div class="timeline-dot"></div><div class="timeline-content"><div class="timeline-year">陕西省电视台</div><div class="timeline-role">电视记者 / 摄像师</div><div class="timeline-desc">参与多项重大新闻事件的拍摄与报道，积累扎实的纪实影像功底。</div></div></div>
+<div class="timeline-item"><div class="timeline-dot"></div><div class="timeline-content"><div class="timeline-year">杨凌农高会</div><div class="timeline-role">首席摄影师</div><div class="timeline-desc">负责重要活动拍摄，包括陕西省长等领导嘉宾的影像记录。</div></div></div>
+<div class="timeline-item"><div class="timeline-dot"></div><div class="timeline-content"><div class="timeline-year">演员宫海滨团队</div><div class="timeline-role">私人摄影师</div><div class="timeline-desc">负责个人形象拍摄、活动跟拍及创意影像创作。</div></div></div>
+<div class="timeline-item"><div class="timeline-dot"></div><div class="timeline-content"><div class="timeline-year">红果平台</div><div class="timeline-role">美术指导 &middot; 《迷情》</div><div class="timeline-desc">担任短剧《迷情》美术指导，作品在红果平台获得现象级传播。</div></div></div>
+<div class="timeline-item"><div class="timeline-dot"></div><div class="timeline-content"><div class="timeline-year">独立创作</div><div class="timeline-role">导演 / 编剧 / 拍摄 / 剪辑</div><div class="timeline-desc">独立完成多部TVC广告、大型活动现场快剪、AI影像创作等项目。</div></div></div>
+</div></section>
+<section id="portfolio"><div class="section-header reveal"><span class="section-tag">Portfolio</span><h2 class="section-title">精选作品</h2><div class="section-line"></div></div><div class="portfolio-tabs reveal"><button class="tab-btn active" data-tab="all">全部作品</button><button class="tab-btn" data-tab="ai">AI创作</button><button class="tab-btn" data-tab="event">活动快剪</button></div><div class="portfolio-grid" id="portfolio-grid">
+<div class="portfolio-card" data-category="ai" data-video="AI类作品/温氏口红.mp4" data-title="温氏口红"><div class="card-thumb"><div class="card-thumb-bg" style="background:linear-gradient(135deg,#1a1a2e,#16213e,#0f3460)"></div><div class="card-play"></div></div><div class="card-info"><div class="card-title">温氏口红</div><div class="card-category">AI创作 &middot; TVC广告</div></div></div>
+<div class="portfolio-card" data-category="ai" data-video="AI类作品/温氏跑车.mp4" data-title="温氏跑车"><div class="card-thumb"><div class="card-thumb-bg" style="background:linear-gradient(135deg,#1a0a2e,#2d1b69,#5b21b6)"></div><div class="card-play"></div></div><div class="card-info"><div class="card-title">温氏跑车</div><div class="card-category">AI创作 &middot; 概念广告</div></div></div>
+<div class="portfolio-card" data-category="ai" data-video="AI类作品/温氏香水.mp4" data-title="温氏香水"><div class="card-thumb"><div class="card-thumb-bg" style="background:linear-gradient(135deg,#0a1a2e,#1e3a5f,#2563eb)"></div><div class="card-play"></div></div><div class="card-info"><div class="card-title">温氏香水</div><div class="card-category">AI创作 &middot; 品牌短片</div></div></div>
+<div class="portfolio-card" data-category="ai" data-video="AI类作品/天问.mp4" data-title="天问"><div class="card-thumb"><div class="card-thumb-bg" style="background:linear-gradient(135deg,#2e1a1a,#691b1b,#b62121)"></div><div class="card-play"></div></div><div class="card-info"><div class="card-title">天问</div><div class="card-category">AI创作 &middot; 概念短片</div></div></div>
+<div class="portfolio-card" data-category="event" data-video="活动快剪视频/25.3.26餐饮协会.mp4" data-title="餐饮协会活动"><div class="card-thumb"><div class="card-thumb-bg" style="background:linear-gradient(135deg,#1a2e1a,#1b692d,#21b65b)"></div><div class="card-play"></div></div><div class="card-info"><div class="card-title">餐饮协会活动</div><div class="card-category">活动快剪 &middot; 现场记录</div></div></div>
+<div class="portfolio-card" data-category="event" data-video="活动快剪视频/25.4.18好房子.mov" data-title="好房子活动"><div class="card-thumb"><div class="card-thumb-bg" style="background:linear-gradient(135deg,#2e2e1a,#69691b,#b6b621)"></div><div class="card-play"></div></div><div class="card-info"><div class="card-title">好房子活动</div><div class="card-category">活动快剪 &middot; 现场记录</div></div></div>
+<div class="portfolio-card" data-category="event" data-video="活动快剪视频/25.4.19城市便捷酒店开业.mp4" data-title="城市便捷酒店开业"><div class="card-thumb"><div class="card-thumb-bg" style="background:linear-gradient(135deg,#1a2e2e,#1b6969,#21b6b6)"></div><div class="card-play"></div></div><div class="card-info"><div class="card-title">城市便捷酒店开业</div><div class="card-category">活动快剪 &middot; 开业仪式</div></div></div>
+<div class="portfolio-card" data-category="event" data-video="活动快剪视频/25.4.30领克.mp4" data-title="领克汽车活动"><div class="card-thumb"><div class="card-thumb-bg" style="background:linear-gradient(135deg,#2e1a2e,#691b69,#b621b6)"></div><div class="card-play"></div></div><div class="card-info"><div class="card-title">领克汽车活动</div><div class="card-category">活动快剪 &middot; 品牌活动</div></div></div>
+<div class="portfolio-card" data-category="event" data-video="活动快剪视频/25.5.1太乙城.mp4" data-title="太乙城活动"><div class="card-thumb"><div class="card-thumb-bg" style="background:linear-gradient(135deg,#1a1a1a,#333333,#4a4a4a)"></div><div class="card-play"></div></div><div class="card-info"><div class="card-title">太乙城活动</div><div class="card-category">活动快剪 &middot; 商业活动</div></div></div>
+</div></section>
+<footer><div class="footer-name reveal">温如鹏</div><div class="footer-tagline reveal reveal-delay-1">CREATIVE DIRECTOR &amp; FILMMAKER</div><div class="footer-links reveal reveal-delay-2"><a href="tel:19225238257" class="footer-link">&#128222; 19225238257</a><a href="mailto:1697621354@qq.com" class="footer-link">&#9993; 1697621354@qq.com</a><span class="footer-link">&#128205; 中国&#183;深圳</span></div><div class="footer-copy reveal reveal-delay-3">&copy; 2026 WEN RUPENG. ALL RIGHTS RESERVED.</div></footer><script>﻿window.addEventListener("load", function() {
+    try { initAll(); } catch(e) { console.error(e); }
+}, false);
+
+function initAll() {
+    var canvas = document.getElementById("particles-canvas");
+    var ctx = canvas.getContext("2d");
+    var particles = [];
+
+    function resizeCanvas() {
+        canvas.width = window.innerWidth;
+        canvas.height = window.innerHeight;
+    }
+    resizeCanvas();
+    window.addEventListener("resize", resizeCanvas);
+
+    function Particle() { this.reset(); }
+    Particle.prototype.reset = function() {
+        this.x = Math.random() * canvas.width;
+        this.y = Math.random() * canvas.height;
+        this.size = Math.random() * 1.5 + 0.5;
+        this.speedX = (Math.random() - 0.5) * 0.3;
+        this.speedY = (Math.random() - 0.5) * 0.3;
+        this.opacity = Math.random() * 0.3 + 0.1;
+    };
+    Particle.prototype.update = function() {
+        this.x += this.speedX;
+        this.y += this.speedY;
+        if (this.x < 0 || this.x > canvas.width || this.y < 0 || this.y > canvas.height) this.reset();
+    };
+    Particle.prototype.draw = function() {
+        ctx.beginPath();
+        ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
+        ctx.fillStyle = "rgba(212,175,55," + this.opacity + ")";
+        ctx.fill();
+    };
+
+    for (var i = 0; i < 60; i++) particles.push(new Particle());
+
+    function animateParticles() {
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+        particles.forEach(function(p) { p.update(); p.draw(); });
+        for (var i = 0; i < particles.length; i++) {
+            for (var j = i + 1; j < particles.length; j++) {
+                var dx = particles[i].x - particles[j].x;
+                var dy = particles[i].y - particles[j].y;
+                var dist = Math.sqrt(dx * dx + dy * dy);
+                if (dist < 120) {
+                    ctx.beginPath();
+                    ctx.moveTo(particles[i].x, particles[i].y);
+                    ctx.lineTo(particles[j].x, particles[j].y);
+                    ctx.strokeStyle = "rgba(212,175,55," + (0.03 * (1 - dist / 120)) + ")";
+                    ctx.stroke();
+                }
+            }
+        }
+        requestAnimationFrame(animateParticles);
+    }
+    animateParticles();
+
+    var lastScroll = 0;
+    var navbar = document.getElementById("navbar");
+    window.addEventListener("scroll", function() {
+        var c = window.pageYOffset;
+        if (c > lastScroll && c > 100) navbar.classList.add("hidden-nav");
+        else navbar.classList.remove("hidden-nav");
+        lastScroll = c;
+    });
+
+    var observer = new IntersectionObserver(function(entries) {
+        entries.forEach(function(entry) {
+            if (entry.isIntersecting) {
+                entry.target.classList.add("visible");
+                if (entry.target.classList.contains("skill-row")) {
+                    var bar = entry.target.querySelector(".skill-bar");
+                    var w = entry.target.dataset.width;
+                    setTimeout(function() { bar.style.width = w + "%"; }, 200);
+                }
+            }
+        });
+    }, { threshold: 0.15, rootMargin: "0px 0px -50px 0px" });
+
+    document.querySelectorAll(".reveal, .skill-row, .timeline-item, .portfolio-card").forEach(function(el) {
+        observer.observe(el);
+    });
+
+    var cards = document.querySelectorAll(".portfolio-card");
+    cards.forEach(function(card) {
+        card.addEventListener("click", function() {
+            var modal = document.getElementById(video-modal);
+                var player = document.getElementById(modal-player);
+                var title = document.getElementById(modal-title);
+                if (!modal || !player) return;
+                player.src = card.dataset.video;
+                player.load();
+                player.play();
+                if (title) title.textContent = card.dataset.title || ";
+                modal.classList.add(active);
+        });
+    });
+
+    var tabBtns = document.querySelectorAll(".tab-btn");
+    tabBtns.forEach(function(btn) {
+        btn.addEventListener("click", function() {
+            tabBtns.forEach(function(b) { b.classList.remove("active"); });
+            btn.classList.add("active");
+            var tab = btn.dataset.tab;
+            cards.forEach(function(card) {
+                if (tab === "all" || card.dataset.category === tab) {
+                    card.style.display = "";
+                    setTimeout(function() { card.classList.add("visible"); }, 50);
+                } else {
+                    card.style.display = "none";
+                    card.classList.remove("visible");
+                }
+            });
+        });
+    });
+
+    document.querySelectorAll("a[href^='#']").forEach(function(a) {
+        a.addEventListener("click", function(e) {
+            e.preventDefault();
+            var t = document.querySelector(this.getAttribute("href"));
+            if (t) t.scrollIntoView({ behavior: "smooth" });
+        });
+    });
+
+    window.addEventListener("scroll", function() {
+        var h = document.getElementById("hero");
+        var s = window.pageYOffset;
+        if (s < h.offsetHeight) {
+            h.style.transform = "translateY(" + s * 0.2 + "px)";
+            h.style.opacity = 1 - s / h.offsetHeight;
+        }
+    });
+
+    var sections = document.querySelectorAll("section[id]");
+    var sideLinks = document.querySelectorAll(".side-number a");
+    window.addEventListener("scroll", function() {
+        var scrollPos = window.pageYOffset + window.innerHeight / 3;
+        sections.forEach(function(sec) {
+            var top = sec.offsetTop;
+            var bottom = top + sec.offsetHeight;
+            var id = sec.getAttribute("id");
+            if (scrollPos >= top && scrollPos < bottom) {
+                sideLinks.forEach(function(link) {
+                    link.classList.remove("active");
+                    if (link.dataset.section === id) link.classList.add("active");
+                });
+            }
+        });
+    });
+
+    document.getElementById("loader").classList.add("hidden");
+    console.log("Resume loaded OK");
+}
+</script>
+<div id="video-modal">
+<button class="modal-close" id="modal-close"></button>
+<div class="modal-video-wrap">
+<video id="modal-player" controls></video>
+</div>
+<div class="modal-title" id="modal-title"></div>
+</div>
+</body></html>
